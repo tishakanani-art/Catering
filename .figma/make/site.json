@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a premium catering business to prospective clients with curated food menus, event service details, and an image gallery.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
